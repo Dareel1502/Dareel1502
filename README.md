@@ -1,3 +1,4 @@
+
 # Daryl Hans Ocao
 
 **BSIT Graduate | Aspiring Software Developer**
@@ -57,7 +58,18 @@ I'm passionate about solving problems, exploring new technologies, and developin
 
 ## Connect With Me
 
-- **Portfolio:** [portfolio-darylhs.vercel.app](https://portfolio-darylhs.vercel.app/)
-- **Email:** [darylhansocao@gmail.com](mailto:darylhansocao@gmail.com)
-- **Instagram:** [@dareel_hans](https://www.instagram.com/dareel_hans/)
+<p align="left">
+  <a href="https://portfolio-darylhs.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="mailto:darylhansocao@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://www.instagram.com/user08260315/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://github.com/Dareel1502">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
