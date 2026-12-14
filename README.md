@@ -1,91 +1,63 @@
-<div align="center">
-  <img height="200" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
-  <h1>DARYL HANS OCAO</h1>
-  <h3>BSIT Student | Aspiring Developer</h3>
-    <a href="https://wakatime.com/@dareel">
-        <img src="https://wakatime.com/badge/user/930b6003-39ee-494a-a3f5-231f22ab7f35.svg" alt="Total time coded since Aug 30 2023" alt="WakaTime Stats" />
-      </a>
-</div>
+# Daryl Hans Ocao
 
----
+**BSIT Graduate | Aspiring Software Developer**
 
-👩‍💻 About Me
-<pRecent Bachelor of Science in Information Technology (BSIT) graduate with a strong foundation in system and software development. Experienced in building web and mobile applications through academic and team projects, with growing expertise in machine learning and data-driven solutions. Passionate about continuous learning, problem-solving, and applying technology to create innovative and efficient systems.</p>
-
----
-
- 
-🌐 Socials
-<div align="center">
-  <a href="https://www.instagram.com/dareel_hans/direct/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="35" alt="instagram" />
+<p align="left">
+  <a href="https://portfolio-darylhs.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://discord.com/invite/rfar2Ukc" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" height="35" alt="discord" />
+  <a href="mailto:darylhansocao@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-444444?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="mailto:darylhansocao@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="35" alt="gmail" />
+  <a href="https://wakatime.com/@dareel">
+    <img src="https://wakatime.com/badge/user/930b6003-39ee-494a-a3f5-231f22ab7f35.svg" alt="WakaTime Coding Activity" />
   </a>
-  <a href="https://www.facebook.com/messages/t/DarylHansOcao" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" height="35" alt="facebook" />
-  </a>
-</div>
+</p>
 
 ---
 
-🛠 Tech Stack
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=js,react,c,java,tailwind,nodejs,express,cpp,figma,python,sql" />
-</div>
+## About Me
+
+I'm a Bachelor of Science in Information Technology graduate with a strong interest in software and web development. I have experience building web and mobile applications through academic and collaborative projects.
+
+I'm passionate about solving problems, exploring new technologies, and developing practical solutions. I'm also continuously improving my skills in machine learning and data-driven applications.
+
+## Tech Stack
+
+**Languages**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+
+**Frontend & Backend**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+
+**Database & Tools**
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
 ---
 
-📊 GitHub Stats
-<div align="center">
-  <table>
-    <tr>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dareel1502&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
-      </td>
-      <td>
-       <img src="https://streak-stats.demolab.com?user=Dareel1502&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=Dareel1502&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-      </td>
-      <td>
-        <a href="https://wakatime.com/@dareel">
-          <img src="https://wakatime.com/share/@dareel/8531b9db-a12a-44de-88cb-3bd1bcda7d91.svg" alt="WakaTime Stats" />
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
+## GitHub Statistics
 
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Dareel1502&show_icons=true&hide_border=true&theme=transparent" alt="GitHub Statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dareel1502&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Most Used Languages" />
+</p>
 
 ---
 
-🔥 Contribution Graph
-<div align="center" style="background-color: black; padding: 10px; border-radius: 10px;">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dareel1502/Dareel1502/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dareel1502/Dareel1502/output/github-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/Dareel1502/Dareel1502/output/github-snake.svg" />
-  </picture>
-</div>
+## Connect With Me
 
----
+- **Portfolio:** [portfolio-darylhs.vercel.app](https://portfolio-darylhs.vercel.app/)
+- **Email:** [darylhansocao@gmail.com](mailto:darylhansocao@gmail.com)
+- **Instagram:** [@dareel_hans](https://www.instagram.com/dareel_hans/)
 
-✍️ Random Dev Quote
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random Quote" />
-</div>
-
----
-
-🔝 Top Repositories
-<div align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=Dareel1502&limit=5&theme=prussian&combine_all_yearly_contributions=true" alt="Top Repos" />
-</div>
