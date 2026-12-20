@@ -1,7 +1,8 @@
+<div align="left" style="font-family: 'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
 
 # Daryl Hans Ocao
 
-**BSIT Graduate | Aspiring Software Developer**
+**Software Engineer | Web Developer | Automation Specialist**
 
 <p align="left">
   <a href="https://portfolio-darylhs.vercel.app/">
@@ -19,15 +20,16 @@
 
 ## About Me
 
-I'm a Bachelor of Science in Information Technology graduate with a strong interest in software and web development. I have experience building web and mobile applications through academic and collaborative projects.
+I engineer high-converting websites, multi-location SEO architectures, and automated lead-capture systems. Full-stack web development, responsive UI/UX, local SEO infrastructure, and GoHighLevel CRM automations work together to attract qualified traffic, convert visitors, and streamline client operations.
 
-I'm passionate about solving problems, exploring new technologies, and developing practical solutions. I'm also continuously improving my skills in machine learning and data-driven applications.
+Always iterating on performance, architecture, and reliability, I treat every deployment as a baseline for continuous improvement.
 
 ## Tech Stack
 
 **Languages**
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
@@ -73,3 +75,4 @@ I'm passionate about solving problems, exploring new technologies, and developin
   </a>
 </p>
 
+</div>
