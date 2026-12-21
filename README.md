@@ -17,9 +17,9 @@
 
 ## About Me
 
-I engineer high-converting websites, multi-location SEO architectures, and automated lead-capture systems. Full-stack web development, responsive UI/UX, local SEO infrastructure, and GoHighLevel CRM automations work together to attract qualified traffic, convert visitors, and streamline client operations.
+I build scalable web applications, intelligent AI-powered solutions, and seamless digital experiences. As a Full-Stack Developer and AI Engineer, I combine modern frontend and backend technologies, API integrations, database architecture, and AI automation to develop reliable, efficient, and user-focused systems.
 
-Always iterating on performance, architecture, and reliability, I treat every deployment as a baseline for continuous improvement.
+Driven by continuous learning and innovation, I focus on building smarter solutions, optimizing performance, and transforming complex ideas into practical, scalable applications. Every project is an opportunity to explore new technologies, refine my skills, and create meaningful digital experiences.
 
 ## Toolkit
 
